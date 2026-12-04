@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国凤凰楼信息寻欢阁论坛 | 城市夜游生活交流社区</title>
+<meta name="description" content="全国凤凰楼信息寻欢阁论坛是聚焦城市夜游与生活交流的线上社区，提供各地凤凰楼信息整理、网友点评与出行参考，帮助用户高效获取真实可信的城市休闲资讯。">
+<meta name="keywords" content="全国凤凰楼信息,寻欢阁论坛,城市夜游,生活交流,凤凰楼资讯">
+<meta name="theme-color" content="#1c2b4a">
+<link rel="canonical" href="https://www.fenghuanglou-bbs.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "全国凤凰楼信息寻欢阁论坛",
+  "url": "https://www.fenghuanglou-bbs.example/",
+  "description": "城市夜游与生活交流社区，整理全国凤凰楼信息与网友点评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "寻欢阁论坛",
+    "url": "https://www.fenghuanglou-bbs.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.fenghuanglou-bbs.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --navy:#16233f;
+    --navy-2:#22355c;
+    --teal:#0f8c8a;
+    --teal-l:#25b3ad;
+    --amber:#e2a13b;
+    --ink:#1d2433;
+    --gray:#5a6478;
+    --line:#dde4ee;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(22,35,63,.08);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .eyebrow{
+    font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--teal);font-weight:700;margin-bottom:.5em;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:.45em;
+    padding:.7em 1.4em;border-radius:999px;border:1px solid transparent;
+    font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s ease;
+    background:var(--teal);color:#fff;
+  }
+  .btn:hover{background:var(--teal-l);transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,140,138,.3);}
+  .btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px;}
+  .btn.ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;}
+  .btn.ghost:hover{background:rgba(255,255,255,.14);}
+  .btn.solid-amber{background:var(--amber);}
+  .btn.solid-amber:hover{background:#f0b355;}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(22,35,63,.96);
+    backdrop-filter:blur(8px);
+    color:#fff;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px;}
+  .brand .mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--teal),var(--amber));
+    display:grid;place-items:center;font-size:.95rem;color:#fff;font-weight:900;
+  }
+  nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.94rem;}
+  nav a{position:relative;padding:.25em 0;color:rgba(255,255,255,.86);transition:.2s;}
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+    background:var(--amber);transition:width .25s;
+  }
+  nav a:hover{color:#fff;}
+  nav a:hover::after,nav a:focus-visible::after{width:100%;}
+  nav a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:4px;}
+  .menu-toggle{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+    color:#fff;border-radius:10px;padding:.45em .8em;font-size:1rem;cursor:pointer;
+  }
+  .menu-toggle:focus-visible{outline:2px solid var(--amber);}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(37,179,173,.35),transparent 60%),
+      linear-gradient(160deg,#16233f 0%,#1d3157 55%,#23406b 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;
+    max-width:640px;max-height:640px;border-radius:50%;
+    background:radial-gradient(circle,rgba(226,161,59,.18),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+    padding:clamp(2.5rem,6vw,4.5rem) 0;
+  }
+  .hero h1{color:#fff;margin-bottom:.4em;}
+  .hero .lead{color:rgba(255,255,255,.86);font-size:clamp(1rem,1.6vw,1.12rem);max-width:36em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.15);}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--amber);}
+  .hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.72);}
+  .hero-art{position:relative;}
+  .hero-art img{
+    border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);
+    aspect-ratio:4/5;object-fit:cover;
+  }
+  .hero-badge{
+    position:absolute;left:-14px;bottom:24px;background:#fff;color:var(--navy);
+    border-radius:14px;padding:.8rem 1.1rem;box-shadow:var(--shadow);
+    font-size:.85rem;font-weight:700;display:flex;gap:.6rem;align-items:center;
+  }
+  .hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(15,140,138,.18);}
+
+  /* 通用 section */
+  section.block{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+  section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .section-head{max-width:44em;margin-bottom:2rem;}
+  .section-head p{color:var(--gray);margin-bottom:0;}
+
+  /* 数据卡片 */
+  .stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.2rem;box-shadow:var(--shadow);transition:.25s;
+  }
+  .stat:hover{transform:translateY(-4px);border-color:var(--teal);}
+  .stat strong{display:block;font-size:1.7rem;color:var(--navy);}
+  .stat span{font-size:.86rem;color:var(--gray);}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.4rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(22,35,63,.13);border-color:rgba(15,140,138,.45);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column;}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:700;color:var(--teal);
+    background:rgba(15,140,138,.1);border-radius:999px;padding:.2em .75em;margin-bottom:.6em;
+  }
+  .card h3{margin-bottom:.4em;}
+  .card p{color:var(--gray);font-size:.93rem;flex:1;}
+  .card .meta{font-size:.8rem;color:#8a93a6;display:flex;justify-content:space-between;align-items:center;gap:.5em;margin-top:.8rem;}
+  .card-actions{display:flex;gap:.6rem;margin-top:.9rem;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;color:var(--gray);
+    border-radius:999px;padding:.35em .9em;font-size:.8rem;cursor:pointer;
+    transition:.2s;display:inline-flex;align-items:center;gap:.35em;
+  }
+  .mini-btn:hover{border-color:var(--teal);color:var(--teal);}
+  .mini-btn:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  .mini-btn.active{background:rgba(15,140,138,.12);border-color:var(--teal);color:var(--teal);font-weight:700;}
+  .mini-btn.fav.active{background:rgba(226,161,59,.16);border-color:var(--amber);color:#a9711b;}
+
+  /* 搜索筛选 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+  }
+  .filter-bar input[type="search"]{
+    flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:999px;
+    padding:.65em 1.1em;font-size:.95rem;font-family:inherit;color:var(--ink);
+    background:var(--bg);
+  }
+  .filter-bar input[type="search"]:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:transparent;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.4em 1em;font-size:.85rem;cursor:pointer;color:var(--gray);transition:.2s;
+    font-family:inherit;
+  }
+  .chip:hover{border-color:var(--teal);color:var(--teal);}
+  .chip.active{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:600;}
+  .chip:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  .empty-hint{color:var(--gray);font-size:.95rem;padding:.6rem 0;display:none;}
+
+  /* 长文排版 */
+  .prose{max-width:52em;}
+  .prose h3{margin-top:1.8em;color:var(--navy);}
+  .prose p{color:#3a4356;}
+  .prose ul{padding-left:1.2em;color:#3a4356;}
+  .prose li{margin-bottom:.5em;}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start;}
+
+  /* 数字亮点 */
+  .highlight-box{
+    background:linear-gradient(150deg,var(--navy),#26406c);color:#fff;
+    border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--shadow);
+  }
+  .highlight-box h3{color:#fff;}
+  .highlight-box p{color:rgba(255,255,255,.82);}
+  .highlight-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+  .highlight-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:rgba(255,255,255,.9);}
+  .highlight-list li span.num{
+    flex:0 0 auto;width:26px;height:26px;border-radius:50%;
+    background:rgba(226,161,59,.22);color:var(--amber);display:grid;place-items:center;
+    font-size:.8rem;font-weight:800;
+  }
+
+  /* FAQ */
+  .faq{max-width:52em;margin:0 auto;display:grid;gap:.9rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s;}
+  .faq-item:hover{border-color:rgba(15,140,138,.5);}
+  .faq-q{
+    width:100%;text-align:left;border:0;background:transparent;cursor:pointer;
+    padding:1.05rem 1.3rem;font-size:1rem;font-weight:600;color:var(--navy);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+    font-family:inherit;
+  }
+  .faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px;}
+  .faq-q .ic{transition:transform .3s;color:var(--teal);font-weight:800;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--gray);}
+  .faq-a p{padding:0 1.3rem 1.1rem;margin:0;font-size:.94rem;}
+
+  /* 评论 */
+  .comments{display:grid;gap:1rem;margin-top:1.6rem;}
+  .comment{
+    display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:1rem 1.1rem;
+  }
+  .avatar{
+    flex:0 0 auto;width:40px;height:40px;border-radius:50%;
+    background:linear-gradient(135deg,var(--teal),var(--navy));
+    color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  }
+  .comment .who{font-weight:700;font-size:.9rem;color:var(--navy);}
+  .comment .when{font-size:.76rem;color:#8a93a6;margin-left:.5em;}
+  .comment p{font-size:.92rem;color:var(--gray);margin:.3em 0 0;}
+  .load-more{display:block;margin:1.4rem auto 0;}
+
+  /* 投稿 */
+  .cta-panel{
+    background:linear-gradient(135deg,#0f8c8a,#16233f);color:#fff;border-radius:22px;
+    padding:clamp(1.8rem,4.5vw,3rem);display:flex;flex-wrap:wrap;gap:1.6rem;
+    align-items:center;justify-content:space-between;box-shadow:var(--shadow);
+  }
+  .cta-panel h2{color:#fff;margin-bottom:.3em;}
+  .cta-panel p{color:rgba(255,255,255,.85);margin:0;max-width:34em;}
+
+  /* 页脚 */
+  footer.site{
+    background:var(--navy);color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;font-size:.92rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .9em;letter-spacing:.5px;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+  footer.site a{color:rgba(255,255,255,.72);transition:.2s;}
+  footer.site a:hover{color:var(--amber);}
+  footer.site a:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:3px;}
+  .foot-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;margin-bottom:.9em;}
+  .copy{
+    margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;color:rgba(255,255,255,.55);
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--navy);color:#fff;padding:.7em 1.3em;border-radius:999px;
+    font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--teal);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(15,140,138,.4);opacity:0;pointer-events:none;
+    transition:.3s;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--teal-l);}
+  .to-top:focus-visible{outline:3px solid var(--amber);outline-offset:2px;}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,24,40,.6);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+  }
+  .modal h3{color:var(--navy);}
+  .modal p{color:var(--gray);font-size:.95rem;}
+  .modal .field{margin-top:1rem;}
+  .modal label{font-size:.85rem;font-weight:600;color:var(--navy);display:block;margin-bottom:.3em;}
+  .modal input,.modal textarea,.modal select{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6em .8em;
+    font-family:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);
+  }
+  .modal input:focus,.modal textarea:focus,.modal select:focus{
+    outline:2px solid var(--teal);outline-offset:1px;border-color:transparent;
+  }
+  .modal-actions{display:flex;justify-content:flex-end;gap:.7rem;margin-top:1.4rem;}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;}
+    .hero-art{max-width:420px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .stats-row{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .two-col{grid-template-columns:1fr;gap:1.6rem;}
+  }
+  @media (max-width:768px){
+    nav ul{
+      position:absolute;top:100%;left:0;right:0;background:var(--navy-2);
+      flex-direction:column;gap:0;padding:.4rem 1.4rem 1rem;display:none;
+      border-bottom:1px solid rgba(255,255,255,.1);
+    }
+    nav ul.open{display:flex;}
+    nav a{display:block;padding:.8em 0;border-bottom:1px solid rgba(255,255,255,.08);}
+    .menu-toggle{display:inline-block;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .stats-row{grid-template-columns:1fr 1fr;}
+    .hero-badge{left:auto;right:12px;bottom:12px;}
+    .cta-panel{flex-direction:column;align-items:flex-start;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+    .to-top{right:14px;bottom:16px;}
+  }
+  @media (max-width:480px){
+    .foot-grid{grid-template-columns:1fr;}
+    .stats-row{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="全国凤凰楼信息寻欢阁论坛首页">
+      <span class="mark" aria-hidden="true">凤</span>
+      <span>寻欢阁论坛</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul id="mainNav">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#city-info">城市资讯</a></li>
+        <li><a href="#guide">出行指南</a></li>
+        <li><a href="#voices">网友点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">CITY NIGHTLIFE COMMUNITY</p>
+        <h1>全国凤凰楼信息寻欢阁论坛</h1>
+        <p class="lead">一个面向城市夜游与生活交流的线上社区。我们持续整理各地凤凰楼信息，汇集网友真实点评、出行参考与在地体验分享，让每一次城市漫游都有据可循、有迹可查、有人可问。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#city-info">浏览城市资讯</a>
+          <a class="btn ghost" href="#join">我要投稿</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>覆盖城市与城区</span></div>
+          <div><strong>1.8万</strong><span>长期活跃会员</span></div>
+          <div><strong>每日</strong><span>更新实地见闻</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="夜色中的城市高楼与街道灯光，呼应全国凤凰楼信息寻欢阁论坛的城市夜游主题" loading="eager" width="900" height="1125">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span> 今日新增 46 条见闻</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据与定位 -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">关于我们</p>
+        <h2>把散落各地的凤凰楼信息，整理成一份可读的城市夜游地图</h2>
+        <p>寻欢阁论坛起步于一群热爱城市夜游的普通网友。我们不生产话题，只负责把真实、有细节、可验证的分享沉淀下来，让全国凤凰楼信息不再零散难寻。</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong>12年</strong><span>社区内容沉淀周期</span></div>
+        <div class="stat"><strong>96.4%</strong><span>点评信息完整度</span></div>
+        <div class="stat"><strong>4.7分</strong><span>会员满意度评分</span></div>
+        <div class="stat"><strong>48小时</strong><span>投稿审核平均时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 城市资讯 + 筛选 -->
+  <section class="block alt" id="city-info">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">城市资讯</p>
+        <h2>全国凤凰楼信息精选：按城市、按主题快速查找</h2>
+        <p>输入城市名或关键词，或点击标签筛选。所有条目来自会员投稿与实地核对，列表会随筛选即时更新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="citySearch" class="sr-only" style="position:absolute;left:-9999px;">搜索城市或关键词</label>
+        <input type="search" id="citySearch" placeholder="搜索城市、商圈或主题，如：杭州 夜游" aria-label="搜索城市或关键词">
+        <div class="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="夜游" type="button">夜游</button>
+          <button class="chip" data-tag="美食" type="button">美食</button>
+          <button class="chip" data-tag="老街" type="button">老街</button>
+          <button class="chip" data-tag="文艺" type="button">文艺</button>
+        </div>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的条目，换个城市名或标签试试。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="夜游" data-text="上海 外滩 南京路 夜景 滨江">
+          <img src="https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=700&q=65" alt="上海外滩夜景与江面灯光，凤凰楼信息中的夜游热门区域" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">夜游 · 上海</span>
+            <h3>外滩到北外滩的滨江夜行线</h3>
+            <p>从十六铺一路走到北外滩，江风、灯光与轮渡构成一条适合慢走的线路。会员整理了沿途补给点与人流高峰时段，避开拥挤时段体验更好。</p>
+            <div class="meta"><span>更新于 2026-11-28</span><span>阅读 4.2k</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button"><span aria-hidden="true">♥</span> <span class="cnt">328</span></button>
+              <button class="mini-btn fav" type="button"><span aria-hidden="true">☆</span> <span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="老街 美食" data-text="成都 宽窄巷子 老街 小吃 夜宵">
+          <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=65" alt="成都老街夜色中的店铺灯光，体现凤凰楼信息的美食与老街主题" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">老街 · 成都</span>
+            <h3>宽窄巷子周边的小吃动线</h3>
+            <p>不扎堆主街，绕到周边的支巷，反而能吃到更从容的一餐。会员列出了几处价格透明、翻台快的小店，适合第一次到成都的游客。</p>
+            <div class="meta"><span>更新于 2026-11-25</span><span>阅读 3.6k</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button"><span aria-hidden="true">♥</span> <span class="cnt">245</span></button>
+              <button class="mini-btn fav" type="button"><span aria-hidden="true">☆</span> <span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文艺" data-text="杭州 西湖 文艺 书店 湖畔">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=65" alt="杭州西湖湖畔的安静步道，对应凤凰楼信息的文艺慢生活板块" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">文艺 · 杭州</span>
+            <h3>西湖西岸的慢读半日</h3>
+            <p>从杨公堤到茅家埠，一路书店与茶馆交替。会员建议留足半天时间，不赶景点，专注在湖畔的安静段落，适合独自出行或小范围结伴。</p>
+            <div class="meta"><span>更新于 2026-11-22</span><span>阅读 2.9k</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button"><span aria-hidden="true">♥</span> <span class="cnt">198</span></button>
+              <button class="mini-btn fav" type="button"><span aria-hidden="true">☆</span> <span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜游 美食" data-text="广州 珠江 夜游 糖水 宵夜">
+          <img src="https://images.unsplash.com/photo-1506815444479-bfdb1e96c566?auto=format&fit=crop&w=700&q=65" alt="广州珠江边的城市夜景与桥梁灯光，凤凰楼信息中的夜游与宵夜组合" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">夜游 · 广州</span>
+            <h3>珠江夜游之后的糖水路线</h3>
+            <p>游船结束不急着回酒店，沿江走到老城区，几间老字号糖水店正好营业。会员写下了路线时长、人均消费和排队情况，参考价值很高。</p>
+            <div class="meta"><span>更新于 2026-11-19</span><span>阅读 3.1k</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button"><span aria-hidden="true">♥</span> <span class="cnt">276</span></button>
+              <button class="mini-btn fav" type="button"><span aria-hidden="true">☆</span> <span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="老街" data-text="西安 城墙 老街 回民街 历史">
+          <img src="https://images.unsplash.com/photo-1599571234909-29ed5d1321d6?auto=format&fit=crop&w=700&q=65" alt="西安城墙与老街建筑立面，展示凤凰楼信息的历史街区主题" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">老街 · 西安</span>
+            <h3>城墙根下的步行观察笔记</h3>
+            <p>沿城墙内侧步行，避开主街商业动线，能看到更日常的城市切面。会员按段落记录了入口位置、休息点与适合拍照的角度。</p>
+            <div class="meta"><span>更新于 2026-11-16</span><span>阅读 2.4k</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button"><span aria-hidden="true">♥</span> <span class="cnt">163</span></button>
+              <button class="mini-btn fav" type="button"><span aria-hidden="true">☆</span> <span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文艺 夜游" data-text="重庆 洪崖洞 夜景 山城 文艺">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=65" alt="山城重庆层叠的灯光建筑与江景，凤凰楼信息的城市夜景参考" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">文艺 · 重庆</span>
+            <h3>山城立体夜景的三处视角</h3>
+            <p>同一片夜景，从桥上、江对岸和对岸高处看完全是三种样子。会员对比了三个视角的交通方式与到达时间，并提醒注意夜间返程车辆。</p>
+            <div class="meta"><span>更新于 2026-11-12</span><span>阅读 3.9k</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button"><span aria-hidden="true">♥</span> <span class="cnt">302</span></button>
+              <button class="mini-btn fav" type="button"><span aria-hidden="true">☆</span> <span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 出行指南 长文 -->
+  <section class="block" id="guide">
+    <div class="wrap two-col">
+      <div class="prose">
+        <p class="eyebrow">出行指南</p>
+        <h2>第一次使用凤凰楼信息，可以从这三步开始</h2>
+        <p>全国凤凰楼信息覆盖面很广，初次接触的人容易在大量条目中迷失。寻欢阁论坛整理了多年来会员反馈最多的疑问，归纳出一套轻量的使用方法：先确定城市与时间，再筛选主题，最后核对近期点评。</p>
+        <h3>第一步：锁定城市与出行时段</h3>
+        <p>同一座城市，白天与夜间的体验可能完全不同。建议先确定停留时间与同行人数，再用搜索框输入城市名，快速缩小范围。论坛的条目都标注了更新日期，优先选择三个月内的内容，避免信息过时。</p>
+        <h3>第二步：按主题标签做二次筛选</h3>
+        <p>夜游、美食、老街、文艺是目前使用频率最高的四个标签。点击标签后，列表会即时过滤，便于在同一城市内组合出半日或一日的动线。多个标签可叠加使用，例如先选城市再选“夜游”。</p>
+        <h3>第三步：交叉核对点评与细节</h3>
+        <p>单条信息未必完整，建议同时阅读两到三条相关点评，关注交通、人流、消费与返程方式这几个要素。会员点评中常出现“走到哪一段人少”“几点之后打车方便”这类细节，往往比攻略正文更有用。</p>
+      </div>
+      <div class="highlight-box">
+        <h3>会员反复提到的四个要点</h3>
+        <p>这些建议来自近一年的点评归纳，适用于大多数城市的凤凰楼信息浏览与实地出行。</p>
+        <ul class="highlight-list">
+          <li><span class="num">01</span><span>优先看更新时间，超过半年的信息务必二次核对。</span></li>
+          <li><span class="num">02</span><span>夜游类条目关注末班交通时间，提前规划返程。</span></li>
+          <li><span class="num">03</span><span>热门区域尽量错峰，工作日晚间体验通常更从容。</span></li>
+          <li><span class="num">04</span><span>消费类信息留意人均区间，避免只参考单一价格。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 网友点评 + 评论交互 -->
+  <section class="block alt" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">网友点评</p>
+        <h2>真实使用者的声音，是凤凰楼信息最有价值的部分</h2>
+        <p>以下是近期会员在寻欢阁论坛留下的公开点评摘要，点击可展开更多。我们保留原始语气，仅做必要的隐私处理。</p>
+      </div>
+
+      <div class="comments" id="commentList">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <span class="who">林间有风</span><span class="when">2026-11-30</span>
+            <p>按论坛里的滨江夜行线走了一遍，确实避开了最挤的一段。比起临时查地图，这种带时间点的信息好用太多，返程也提前看好了末班地铁。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <span class="who">陈小满</span><span class="when">2026-11-27</span>
+            <p>第一次来成都，按小吃动线走，没有被主街的人流带着走。价格写得比较实在，人均和实际差不多，适合行程紧的人直接抄作业。</p>
+          </div>
+        </div>
+        <div class="comment comment-hidden" hidden>
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <span class="who">周末去看江</span><span class="when">2026-11-24</span>
+            <p>广州那条糖水路线亲测可行，游船下船后走过去二十分钟左右。建议带件薄外套，江边风比想象中大，店里位置不多，晚一点要等。</p>
+          </div>
+        </div>
+        <div class="comment comment-hidden" hidden>
+          <div class="avatar" aria-hidden="true">阿</div>
+          <div>
+            <span class="who">阿陌</span><span class="when">2026-11-21</span>
+            <p>西安城墙那段笔记写得很细，连哪一段有长椅都标了。我喜欢这种不吹不黑的风格，凤凰楼信息如果都能这样整理，出门前做功课会轻松很多。</p>
+          </div>
+        </div>
+        <div class="comment comment-hidden" hidden>
+          <div class="avatar" aria-hidden="true">许</div>
+          <div>
+            <span class="who">许三页</span><span class="when">2026-11-18</span>
+            <p>重庆三个视角的对比很实用，尤其是提醒夜间返程车辆。我们是两个人出行，按推荐顺序走完没有绕路，整体节奏舒服。</p>
+          </div>
+        </div>
+      </div>
+      <button class="btn ghost load-more" id="loadMoreBtn" type="button" style="background:var(--navy);border-color:var(--navy);">展开更多点评</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <p class="eyebrow">常见问答</p>
+        <h2>关于全国凤凰楼信息与寻欢阁论坛的常见问题</h2>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">论坛里的凤凰楼信息多久更新一次？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会员投稿为持续更新，编辑团队每周做一次集中梳理，重点城市与热门主题通常三天内会有新的点评补充。条目页会显示具体更新日期，便于判断时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条凤凰楼信息是否可信？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议同时看更新日期、作者历史投稿与其他会员的补充点评。信息越具体、时间越近、有多人交叉印证，可信度越高。论坛也会对明显失真的内容做标注或下架处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到我所在的城市怎么办？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先搜索邻近城市或所属省份，查看区域性的通用建议。如果确实缺失，欢迎通过页面底部的投稿入口提交你掌握的信息，审核通过后会补充到对应城市分组。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿有哪些基本要求？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容需为本人真实体验，包含时间、地点与可核对的细节，避免夸张描述与广告性质内容。涉及个人隐私的信息请勿提交，编辑会在发布前统一处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以用手机浏览和收藏吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面为移动端优先设计，搜索、标签筛选、点赞、收藏与复制链接均可在手机上完成。收藏状态保存在本地浏览器，清除浏览器数据后会重置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="block alt" id="join">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>把你的城市见闻，写进凤凰楼信息</h2>
+          <p>一条带时间和细节的记录，可能帮到很多正在规划行程的人。寻欢阁论坛长期开放投稿入口，所有内容经审核后发布。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;">
+          <button class="btn solid-amber" id="submitBtn" type="button">填写投稿信息</button>
+          <button class="btn ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#25b3ad,#e2a13b);display:grid;place-items:center;font-weight:900;" aria-hidden="true">凤</span>寻欢阁论坛</div>
+        <p style="max-width:26em;color:rgba(255,255,255,.62);">全国凤凰楼信息交流社区，记录城市夜游与生活见闻，坚持具体、可核对、有温度的内容标准。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#city-info">城市资讯</a></li>
+          <li><a href="#guide">出行指南</a></li>
+          <li><a href="#voices">网友点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#city-info">夜游线路</a></li>
+          <li><a href="#city-info">老街漫步</a></li>
+          <li><a href="#city-info">城市美食</a></li>
+          <li><a href="#city-info">文艺半日</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与社区</h4>
+        <ul>
+          <li><a href="#join">我要投稿</a></li>
+          <li><a href="#voices">查看点评</a></li>
+          <li><a href="#about">关于论坛</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 全国凤凰楼信息寻欢阁论坛 · 内容仅供城市生活交流参考</span>
+      <span>本站由会员共同维护 · 更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿到寻欢阁论坛</h3>
+    <p>请填写你掌握的城市见闻，编辑会在两个工作日内反馈审核结果。</p>
+    <div class="field">
+      <label for="fCity">城市</label>
+      <input id="fCity" type="text" placeholder="例如：杭州">
+    </div>
+    <div class="field">
+      <label for="fTheme">主题</label>
+      <select id="fTheme">
+        <option>夜游</option>
+        <option>美食</option>
+        <option>老街</option>
+        <option>文艺</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="fContent">见闻内容</label>
+      <textarea id="fContent" rows="4" placeholder="写下时间、地点与具体细节，会更有参考价值"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="mini-btn" id="closeModal" type="button" style="padding:.6em 1.2em;">取消</button>
+      <button class="btn" id="sendModal" type="button" style="padding:.6em 1.4em;">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('citySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + card.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('#cardGrid .mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10);
+      var on = btn.classList.toggle('active');
+      cnt.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#cardGrid .mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var txt = btn.querySelector('.fav-txt');
+      var on = btn.classList.toggle('active');
+      txt.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var loadMoreBtn = document.getElementById('loadMoreBtn');
+  loadMoreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('#commentList .comment-hidden[hidden]');
+    if(hidden.length){
+      hidden.forEach(function(c){ c.hidden = false; c.classList.add('comment-hidden'); });
+      loadMoreBtn.textContent = '收起多余点评';
+      showToast('已展开更多点评');
+    } else {
+      document.querySelectorAll('#commentList .comment[hidden=""]').forEach(function(c){});
+      var all = document.querySelectorAll('#commentList .comment');
+      all.forEach(function(c, i){ if(i >= 3) c.hidden = true; });
+      loadMoreBtn.textContent = '展开更多点评';
+      showToast('已收起');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqBox .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqBox .faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = '';
+        q.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var submitBtn = document.getElementById('submitBtn');
+  var closeModal = document.getElementById('closeModal');
+  var sendModal = document.getElementById('sendModal');
+  submitBtn.addEventListener('click', function(){ modal.classList.add('show'); });
+  closeModal.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  sendModal.addEventListener('click', function(){
+    var city = document.getElementById('fCity').value.trim();
+    var content = document.getElementById('fContent').value.trim();
+    if(!city || !content){
+      showToast('请填写城市与见闻内容');
+      return;
+    }
+    modal.classList.remove('show');
+    showToast('投稿已提交，编辑将尽快审核');
+    document.getElementById('fCity').value = '';
+    document.getElementById('fContent').value = '';
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
